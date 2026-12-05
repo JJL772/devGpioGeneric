@@ -4,6 +4,7 @@ record(bo, "$(P)GPIO$(NCHIP)_L$(LINE)_OUT")
     field(OUT, "@$(CHIP),$(LINE)")
     field(ZNAM, "OFF")
     field(ONAM, "ON")
+    info(autosaveFields, "ZNAM ONAM OSV ZSV DESC VAL HIGH IVOA IVOV COSV")
 }
 
 record(bi, "$(P)GPIO$(NCHIP)_L$(LINE)_IN")
@@ -13,6 +14,7 @@ record(bi, "$(P)GPIO$(NCHIP)_L$(LINE)_IN")
     field(ZNAM, "OFF")
     field(ONAM, "ON")
     field(SCAN, "I/O Intr")
+    info(autosaveFields, "ZNAM ONAM OSV ZSV DESC COSV")
 }
 
 record(mbbo, "$(P)GPIO$(NCHIP)_L$(LINE)_POLARITY")
@@ -26,6 +28,7 @@ record(mbbo, "$(P)GPIO$(NCHIP)_L$(LINE)_POLARITY")
     field(ONST, "Active Low")
     field(ONVL, "1")
     field(PINI, "YES")
+    info(autosaveFields, "DESC VAL")
 }
 
 record(mbbo, "$(P)GPIO$(NCHIP)_L$(LINE)_TYPE")
@@ -41,6 +44,7 @@ record(mbbo, "$(P)GPIO$(NCHIP)_L$(LINE)_TYPE")
     field(TWST, "InputLatched")
     field(TWVL, "2")
     field(PINI, "YES")
+    info(autosaveFields, "DESC VAL")
 }
 
 record(mbbo, "$(P)GPIO$(NCHIP)_L$(LINE)_DRIVE")
@@ -56,6 +60,7 @@ record(mbbo, "$(P)GPIO$(NCHIP)_L$(LINE)_DRIVE")
     field(TWST, "Open Drain")
     field(TWVL, "2")
     field(PINI, "YES")
+    info(autosaveFields, "DESC VAL")
 }
 
 record(mbbo, "$(P)GPIO$(NCHIP)_L$(LINE)_BIAS")
@@ -71,6 +76,7 @@ record(mbbo, "$(P)GPIO$(NCHIP)_L$(LINE)_BIAS")
     field(TWST, "Pull Up")
     field(TWVL, "2")
     field(PINI, "YES")
+    info(autosaveFields, "DESC VAL")
 }
 
 record(bo, "$(P)GPIO$(NCHIP)_L$(LINE)_RESET")
@@ -79,6 +85,7 @@ record(bo, "$(P)GPIO$(NCHIP)_L$(LINE)_RESET")
     field(DESC, "Reset latched input values")
     field(OUT, "@$(CHIP),$(LINE),reset")
     field(VAL, "0")
+    info(autosaveFields, "DESC")
 }
 
 record(longout, "$(P)GPIO$(NCHIP)_L$(LINE)_DEBOUNCE")
@@ -88,4 +95,5 @@ record(longout, "$(P)GPIO$(NCHIP)_L$(LINE)_DEBOUNCE")
     field(OUT, "@$(CHIP),$(LINE),debounce")
     field(VAL, "0")
     field(PINI, "YES")
+    info(autosaveFields, "DESC VAL")
 }
